@@ -1,2 +1,2 @@
-# DSA---Project
-DSA Lab Project
+#SchoolCRM — Smart School Management System
+SchoolCRM is a Java-based console application that simulates a real-world school management system using six custom-implemented Data Structures — Custom Hash Table, Binary Search Tree, Graph, Queue, Stack, and LinkedList — without using any built-in Java collections. The system supports multiple schools on a single platform where each school has a dedicated Admin who logs in through a unique email and password to manage teachers, students, classrooms, and attendance records independently. All data is stored in simple text files and the goal of this project is to demonstrate how Data Structures and Algorithms can be applied practically in a real-world academic domain.
